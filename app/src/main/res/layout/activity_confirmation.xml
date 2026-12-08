@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2FAF4"
+    android:orientation="vertical"
+    tools:context=".ConfirmationActivity">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0B5D3B"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="Confirmation"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtConfirmation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E3F3E8"
+            android:padding="14dp"
+            android:textColor="#1B8A4B"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="✓ Registration complete" />
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#E3F3E8"
+            android:padding="14dp"
+            android:textColor="#0B3D2E"
+            android:textSize="18sp"
+            tools:text="Juan Dela Cruz" />
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#1B8A4B"
+            android:text="SHARE SUMMARY"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="28dp" />
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#0B5D3B"
+            android:text="HOME"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="28dp" />
+
+    </LinearLayout>
+</LinearLayout>
